@@ -31,7 +31,7 @@ Then open http://localhost:8000. To use another port, run `PORT=9000 python nbaA
 
 ## Put it online
 
-**Vercel:** import this repository and deploy. `vercel.json` and `api/index.py` handle the setup.
+**Vercel:** import this repository and deploy. It detects Flask and starts the app from `api/index.py`.
 
 **Render or similar:** build with `pip install -r requirements.txt` and start with `gunicorn nbaAPI:app`.
 
@@ -41,7 +41,7 @@ Then open http://localhost:8000. To use another port, run `PORT=9000 python nbaA
 |---|---|
 | `nbaAPI.py` | Flask server: gets data from ESPN and shapes it for the page |
 | `index.html`, `static/` | The page, its styles and its script |
-| `api/index.py`, `vercel.json` | Lets Vercel run the Flask app |
+| `api/index.py` | Where Vercel starts the Flask app |
 | `tests/` | Tests, with saved ESPN data so they run offline |
 
 ## API endpoints
