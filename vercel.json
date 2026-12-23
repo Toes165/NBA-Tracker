@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(scoreboard|standings|health)", "destination": "/api/index" }
+  ]
+}

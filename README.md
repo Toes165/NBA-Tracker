@@ -1,117 +1,66 @@
-# GROUP MEMBERS: Anderson, Gurmehhar, Nhieu, Harri
-
 # NBA Live Scoreboard and Standings Tracker
 
-This project is a web-based application that displays live NBA game scores, recent playoff series, and current NBA standings. It is built using Flask (Python) for the backend and HTML, CSS, and JavaScript for the frontend. Data is fetched using the `nba_api` library, found here: https://github.com/swar/nba_api
+A web app that shows live NBA scores, recent results, upcoming games and current standings.
 
----
+**Group members:** Anderson, Gurmehhar, Nhieu, Harri
+
+It uses Flask (Python) for the backend and plain HTML, CSS and JavaScript for the page. Data comes from ESPN's public feeds, so there is no API key to set up.
 
 ## Features
 
-- Live game updates (refreshed every 30 seconds)
-- Tabs for navigating:
-  - Current/Upcoming NBA game
-  - Recent playoff series/games
-  - League standings with wins/losses and rank
-- ESPN team logos displayed for each team
-- Message shown when there are no scheduled games today
-- Display of NBA season year in standings section
+- Today's games, with live games first, refreshed every 30 seconds
+- Recent results, and the next set of games once today's have finished
+- Standings by conference for the current season, with playoff and play-in lines
+- Game times shown in the visitor's own time zone
+- If ESPN is briefly unavailable, the last scores stay on screen
 
----
+## Run it locally
 
-## Project Structure
+You need Python 3.10 or higher.
 
-/ProjectRoot  
-├── nbaAPI.py                 # Flask backend server  
-├── /static  
-│   └── style.css          # Optional external stylesheet  
-├── index.html             # Optional HTML template (if using render_template) 
-├── dependencies.txt       # Python package requirements  
-├── server.js              # JS server for local testing  
-└── README.md              # Project documentation
+```bash
+git clone https://github.com/Toes165/NBA-Tracker
+cd NBA-Tracker
+python3 -m venv venv
+source venv/bin/activate      # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+python nbaAPI.py
+```
 
----
+Then open http://localhost:8000. To use another port, run `PORT=9000 python nbaAPI.py`.
 
-## How to Run
+## Put it online
 
-### Prerequisites
+**Vercel:** import this repository and deploy. `vercel.json` and `api/index.py` handle the setup.
 
-- Python 3.11 or higher
-- pip package manager
+**Render or similar:** build with `pip install -r requirements.txt` and start with `gunicorn nbaAPI:app`.
 
-### Step-by-step Instructions
+## Project structure
 
-1. **Clone the repository** (or download the files manually):
-   ```bash
-   git clone https://github.com/Toes165/NBA-Tracker
-   cd NBA-Tracker
-   ```
+| File | What it does |
+|---|---|
+| `nbaAPI.py` | Flask server: gets data from ESPN and shapes it for the page |
+| `index.html`, `static/` | The page, its styles and its script |
+| `api/index.py`, `vercel.json` | Lets Vercel run the Flask app |
+| `tests/` | Tests, with saved ESPN data so they run offline |
 
-2. **Create a virtual environment** (optional but recommended):
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows use: venv\Scripts\activate
-   ```
+## API endpoints
 
-3. **Install dependencies**:
-   ```bash
-   pip install 
-   flask
-   nba_api
-   gunicorn
-   flask-cors
-   ```
+- `/scoreboard`: today's games, recent results and the next games
+- `/standings`: both conferences in seed order
+- `/health`: returns `OK`
 
-4. **Run the Flask app**:
-   ```bash
-   python nbaAPI.py
-   ```
+## Tests
 
-5. **Open your browser** and go to:
-   ```
-   http://localhost:5000/
-   ```
+```bash
+python -m unittest discover tests
+```
 
----
+## Good to know
 
-## API Endpoints
+ESPN's feeds are public but not officially documented, so their format could change. The first version of this app used `nba_api`, whose standings source does not answer requests from most hosting providers.
 
-- `/scoreboard` — Returns today's current or upcoming game and two recent series.
-- `/standings` — Returns the NBA standings with team names, wins, and losses.
+## Ideas for later
 
-Both endpoints use `nba_api`:
-- `nba_api.live.nba.endpoints.scoreboard`
-- `nba_api.stats.endpoints.leaguestandings`
-
----
-
-## Design Overview
-
-- Tab-based layout (Games | Standings)
-- Simple HTML/CSS with JavaScript dynamic content updates
-- 30-second auto-polling for live game scores
-- Responsive and modern design
-
----
-
-## Known Issues / Limitations
-
-- Season year is currently '2024-2025'
-- Only games for the current day are shown (no future or full schedule)
-- For site to work without being locally ran, it needs to be redeployed after 15 minutes of inactivity
----
-
-## Future Enhancements
-
-- Dynamically fetch and display season year
-- Add player statistics and box scores
-- Add full game schedule and support for other dates
-- Improve mobile responsiveness and accessibility
-
----
-
-
-
-
-
-
+- Player stats and box scores
+- A full schedule with a date picker
