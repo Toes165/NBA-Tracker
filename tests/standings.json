@@ -1,0 +1,1160 @@
+{
+ "children": [
+  {
+   "name": "Eastern Conference",
+   "standings": {
+    "seasonDisplayName": "2026-27",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Bucks",
+       "shortDisplayName": "Bucks",
+       "abbreviation": "MIL",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "5"
+       },
+       {
+        "name": "losses",
+        "displayValue": "26"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".161"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "17"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L8"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "15"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Wizards",
+       "shortDisplayName": "Wizards",
+       "abbreviation": "WSH",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "11"
+       },
+       {
+        "name": "losses",
+        "displayValue": "19"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".367"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "10.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "13"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Hornets",
+       "shortDisplayName": "Hornets",
+       "abbreviation": "CHA",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "10"
+       },
+       {
+        "name": "losses",
+        "displayValue": "18"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".357"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "10.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "14"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Nets",
+       "shortDisplayName": "Nets",
+       "abbreviation": "BKN",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "11"
+       },
+       {
+        "name": "losses",
+        "displayValue": "18"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".379"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "10"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W2"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "12"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Raptors",
+       "shortDisplayName": "Raptors",
+       "abbreviation": "TOR",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "12"
+       },
+       {
+        "name": "losses",
+        "displayValue": "17"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".414"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "9"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "9"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Bulls",
+       "shortDisplayName": "Bulls",
+       "abbreviation": "CHI",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "12"
+       },
+       {
+        "name": "losses",
+        "displayValue": "17"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".414"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "9"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L2"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "10"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Pacers",
+       "shortDisplayName": "Pacers",
+       "abbreviation": "IND",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "12"
+       },
+       {
+        "name": "losses",
+        "displayValue": "17"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".414"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "9"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "11"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Cavaliers",
+       "shortDisplayName": "Cavaliers",
+       "abbreviation": "CLE",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "13"
+       },
+       {
+        "name": "losses",
+        "displayValue": "17"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".433"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "8.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W2"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "8"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Knicks",
+       "shortDisplayName": "Knicks",
+       "abbreviation": "NY",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "15"
+       },
+       {
+        "name": "losses",
+        "displayValue": "14"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".517"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "6"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L2"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "7"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Magic",
+       "shortDisplayName": "Magic",
+       "abbreviation": "ORL",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "15"
+       },
+       {
+        "name": "losses",
+        "displayValue": "13"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".536"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "5.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "6"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Pistons",
+       "shortDisplayName": "Pistons",
+       "abbreviation": "DET",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "17"
+       },
+       {
+        "name": "losses",
+        "displayValue": "12"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".586"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "4"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "5"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Hawks",
+       "shortDisplayName": "Hawks",
+       "abbreviation": "ATL",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "17"
+       },
+       {
+        "name": "losses",
+        "displayValue": "11"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".607"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "3.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "4"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "76ers",
+       "shortDisplayName": "76ers",
+       "abbreviation": "PHI",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "19"
+       },
+       {
+        "name": "losses",
+        "displayValue": "10"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".655"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "2"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "3"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Heat",
+       "shortDisplayName": "Heat",
+       "abbreviation": "MIA",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "20"
+       },
+       {
+        "name": "losses",
+        "displayValue": "9"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".690"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "1"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W3"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "2"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Celtics",
+       "shortDisplayName": "Celtics",
+       "abbreviation": "BOS",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "21"
+       },
+       {
+        "name": "losses",
+        "displayValue": "8"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".724"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "-"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W9"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "1"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Western Conference",
+   "standings": {
+    "seasonDisplayName": "2026-27",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Kings",
+       "shortDisplayName": "Kings",
+       "abbreviation": "SAC",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "4"
+       },
+       {
+        "name": "losses",
+        "displayValue": "24"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".143"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "19.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L2"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "15"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Clippers",
+       "shortDisplayName": "Clippers",
+       "abbreviation": "LAC",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "5"
+       },
+       {
+        "name": "losses",
+        "displayValue": "23"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".179"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "18.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L8"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "14"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Jazz",
+       "shortDisplayName": "Jazz",
+       "abbreviation": "UTAH",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "7"
+       },
+       {
+        "name": "losses",
+        "displayValue": "23"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".233"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "17.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L5"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "13"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Pelicans",
+       "shortDisplayName": "Pelicans",
+       "abbreviation": "NO",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "8"
+       },
+       {
+        "name": "losses",
+        "displayValue": "23"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".258"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "17"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L5"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "12"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Suns",
+       "shortDisplayName": "Suns",
+       "abbreviation": "PHX",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "15"
+       },
+       {
+        "name": "losses",
+        "displayValue": "14"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".517"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "9"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W5"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "11"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Thunder",
+       "shortDisplayName": "Thunder",
+       "abbreviation": "OKC",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "15"
+       },
+       {
+        "name": "losses",
+        "displayValue": "14"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".517"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "9"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "10"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Warriors",
+       "shortDisplayName": "Warriors",
+       "abbreviation": "GS",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "15"
+       },
+       {
+        "name": "losses",
+        "displayValue": "13"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".536"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "8.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "9"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Nuggets",
+       "shortDisplayName": "Nuggets",
+       "abbreviation": "DEN",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "15"
+       },
+       {
+        "name": "losses",
+        "displayValue": "12"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".556"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "8"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "8"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Mavericks",
+       "shortDisplayName": "Mavericks",
+       "abbreviation": "DAL",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "16"
+       },
+       {
+        "name": "losses",
+        "displayValue": "11"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".593"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "7"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "6"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Trail Blazers",
+       "shortDisplayName": "Trail Blazers",
+       "abbreviation": "POR",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "17"
+       },
+       {
+        "name": "losses",
+        "displayValue": "12"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".586"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "7"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "7"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Grizzlies",
+       "shortDisplayName": "Grizzlies",
+       "abbreviation": "MEM",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "20"
+       },
+       {
+        "name": "losses",
+        "displayValue": "11"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".645"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "5"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Timberwolves",
+       "shortDisplayName": "Timberwolves",
+       "abbreviation": "MIN",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "20"
+       },
+       {
+        "name": "losses",
+        "displayValue": "10"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".667"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "4.5"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L3"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "4"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Rockets",
+       "shortDisplayName": "Rockets",
+       "abbreviation": "HOU",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "21"
+       },
+       {
+        "name": "losses",
+        "displayValue": "8"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".724"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "3"
+       },
+       {
+        "name": "streak",
+        "displayValue": "L1"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "3"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Lakers",
+       "shortDisplayName": "Lakers",
+       "abbreviation": "LAL",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "23"
+       },
+       {
+        "name": "losses",
+        "displayValue": "6"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".793"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "1"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W5"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "2"
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Spurs",
+       "shortDisplayName": "Spurs",
+       "abbreviation": "SA",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+        }
+       ]
+      },
+      "stats": [
+       {
+        "name": "wins",
+        "displayValue": "25"
+       },
+       {
+        "name": "losses",
+        "displayValue": "6"
+       },
+       {
+        "name": "winPercent",
+        "displayValue": ".806"
+       },
+       {
+        "name": "gamesBehind",
+        "displayValue": "-"
+       },
+       {
+        "name": "streak",
+        "displayValue": "W2"
+       },
+       {
+        "name": "playoffSeed",
+        "displayValue": "1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

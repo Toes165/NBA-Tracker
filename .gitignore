@@ -1,0 +1,8 @@
+node_modules/
+.idea/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vercel
+.DS_Store
